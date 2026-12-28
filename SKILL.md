@@ -1,16 +1,17 @@
 ---
 name: book-study
-description: Process book files (PDF or DOCX) chapter by chapter: extract chapters, generate concise summaries with active learning techniques, create interactive HTML flashcards, and produce review questions.
+description: Process book files (PDF or DOCX) chapter by chapter: extract chapters, generate concise summaries with active learning techniques, create interactive HTML flashcards, produce a technical glossary (source term, Persian equivalent, and brief Persian explanation), and produce review questions.
 ---
 
 # Workflow
 1. فایل کتاب (PDF ترجیحاً، یا DOCX) را بگیر
 2. متن را استخراج کن (`pdfplumber` یا `pdftotext` برای PDF)
 3. فصل‌ها را با جستجوی "Chapter"، "فصل"، "CHAPTER" یا سرفصل‌های اصلی تشخیص بده. اگر مبهم بود از کاربر محدوده صفحات بپرس.
-4. برای هر فصل سه خروجی تولید کن:
+4. برای هر فصل چهار خروجی تولید کن:
    - **خلاصه منسجم ۱۵۰ تا ۴۰۰ کلمه‌ای** (مفاهیم کلیدی ← استدلال‌ها ← مثال‌ها ← نکات کلیدی)
    - **فلش‌کارت تعاملی HTML** (۸ تا ۱۵ کارت با کیفیت): دقیقاً از قالب `references/flashcard-template.html` استفاده کن و فقط آرایه `CARDS` را با سوال و جواب‌های فصل جایگزین کن. خروجی باید تک‌فایل، با انیمیشن برگرداندن کارت، و قابل استفاده آفلاین باشد.
    - **۵ تا ۱۰ سوال مروری** (ترکیبی از چندگزینه‌ای و تشریحی) همراه با پاسخ‌نامه
+   - **واژه‌نامهٔ تخصصی (Glossary)**: اصطلاحات فنی و ادبیات تخصصی همان فصل را فهرست کن تا ذهن خواننده به واژگان تخصصی کتاب عادت کند. هر مدخل سه بخش داشته باشد: اصطلاح اصلی به زبان منبع (معمولاً انگلیسی)، معادل فارسی، و توضیح کوتاه و روشن به فارسی.
 
 # تکنیک‌های یادگیری فعال (در خروجی هر فصل به صورت کوتاه و کاربردی لحاظ شود)
 1. **بازیابی فعال (Retrieval Practice)**: بعد از خلاصه هر فصل، چند سؤال بازیابی بگذار تا کاربر بدون نگاه به متن به آن‌ها جواب بدهد.
