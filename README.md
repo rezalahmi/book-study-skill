@@ -9,6 +9,7 @@
 - خلاصه‌ای منسجم در ۱۵۰ تا ۴۰۰ کلمه، شامل مفاهیم کلیدی، استدلال‌ها، مثال‌ها و نکات کلیدی
 - فلش‌کارت تعاملی (۸ تا ۱۵ کارت) در یک فایل HTML که بدون اینترنت هم در مرورگر باز می‌شود
 - ۵ تا ۱۰ سؤال مروری چندگزینه‌ای و تشریحی، همراه با پاسخ‌نامه
+- واژه‌نامهٔ تخصصی (Glossary): اصطلاحات فنی فصل با اصطلاح اصلی به زبان منبع (معمولاً انگلیسی)، معادل فارسی، و توضیح کوتاه و روشن به فارسی
 
 ## تکنیک‌های یادگیری فعال
 
@@ -36,4 +37,4 @@
 
 ## English summary
 
-**book-study** is an AI agent skill for studying PDF or DOCX books chapter by chapter to keep token usage low. For each chapter, it produces a 150–400 word summary, 8–15 interactive flashcards in a single offline HTML file, and 5–10 review questions with an answer key, using six active learning techniques. Output is in Persian unless another language is requested. Copy the folder into your agent's skills directory, or provide `SKILL.md` together with `references/flashcard-template.html`.
+**book-study** is an AI agent skill for studying PDF or DOCX books chapter by chapter to keep token usage low. For each chapter, it produces a 150–400 word summary, 8–15 interactive flashcards in a single offline HTML file, 5–10 review questions with an answer key, and a technical glossary (source term, Persian equivalent, and a short Persian explanation), using six active learning techniques. Output is in Persian unless another language is requested. Copy the folder into your agent's skills directory, or provide `SKILL.md` together with `references/flashcard-template.html`.
